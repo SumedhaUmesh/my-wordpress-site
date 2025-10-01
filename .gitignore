@@ -1,0 +1,17 @@
+.DS_Store
+
+# DDEV internals
+.ddev/.global_commands/
+.ddev/db_snapshots/
+
+# WordPress core
+web/wp-admin/
+web/wp-includes/
+
+# WordPress generated files
+web/wp-content/cache/
+web/wp-content/uploads/
+
+# Composer stuff
+vendor/
+composer.lock
